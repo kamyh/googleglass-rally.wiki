@@ -5,4 +5,5 @@ Pour voir ce que les google glass voient (en mode 2.5 FPS) :
 * télécharger: https://adakoda.github.io/android-screen-monitor/
 * ajouter adb dans votre path (<SDK_PATH>/plateform-tools/…) et lancer avec :
 java -jar asm.jar
+
 Ne pas oublier d'autoriser les google glass a faire confiance au PC (il faut mettre les google glass)
