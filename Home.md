@@ -6,4 +6,4 @@ TODO:
 * comment communiquer entre google glass et téléphone
 * use cases --> maquettes --> structure de code
 
-![screenshot](/img/20160312.jpg?raw=true)
+![](https://framapic.org/dlvcA0JdrZXm/itD6V0qDdth1)
